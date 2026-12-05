@@ -1,0 +1,6 @@
+# Ignore unnecessary folders 
+logs/
+.venv/
+data/
+__pycache__/
+.pytest_cache/
